@@ -21,13 +21,13 @@ My Boy! and Linkboy offer identical functionality and user interfaces. The only 
 
 Both apps are developed and updated simultaneously, and are fully compatible with each other. You can share save states, play together through link cable emulation, and synchronize saves through Google Drive.
 
-- **My Boy!** is a paid app on Google Play that you purchase upfront.
+- **My Boy!** is available on Android as a paid app that you purchase upfront.
 
   <div style="margin-left: 1.5em;">
     <a href="https://play.google.com/store/apps/details?id=com.fastemulator.gba"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:60px;width:auto;max-width:none;"></a>
   </div>
 
-- **Linkboy** is free to download, with a one-time purchase to unlock Premium features. It's available on Android and iOS, where it's listed as Linking Boy.
+- **Linkboy** is available on Android and iOS (listed as Linking Boy on iOS). It's free to download, with a one-time purchase to unlock Premium features.
 
   <div style="margin-left: 1.5em; display: flex; align-items: center; gap: 8px;">
     <a href="https://apps.apple.com/us/app/linking-boy/id6695762604"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:40px;width:auto;max-width:none;display:block;"></a>
