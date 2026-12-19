@@ -44,7 +44,10 @@ theme:
         icon: material/brightness-3
         name: Switch to system preference
 
-copyright: Copyright &copy; 2024-2025 Pixel Respawn LLC
+copyright: Copyright &copy; 2024-2026 Pixel Respawn LLC
+
+hooks:
+  - hooks/copyright.py
 
 extra_css:
   - stylesheets/extra.css
