@@ -1,5 +1,31 @@
 # Introduction
 
-## What is Linkboy?
+## What is My Boy!?
 
-Linkboy (aka Linking Boy on iOS) is a [GBA](https://en.wikipedia.org/wiki/Game_Boy_Advance) emulator, making it possible to run classic games on modern mobile devices. Among many other things, it emulates [Game Link Cable](https://en.wikipedia.org/wiki/Game_Link_Cable), allowing you to play multi-player games through local networks.
+My Boy! is a fast, full-featured **GBA/GBC/GB emulator**, bringing classic handheld gaming to modern devices.
+
+### Key Features
+
+- ⚡ **Lightning-fast, battery-efficient emulation**
+- 🔗 **Link cable emulation** – Play with up to 4 players via local network or on the same device
+- 🏆 **RetroAchievements support**
+- 📱 **Cartridge feature emulation** – Gyroscope, light sensor, rumble, and GB Camera
+- 🎨 **Controller skins** and customizable virtual controls
+- ☁️ **Robust Google Drive sync and backup**
+- ✨ **GPU shaders** – Combine multiple effects for custom visuals
+- 🖌️ **Modern interface**
+
+## Relationship to Linkboy
+
+My Boy! and Linkboy offer identical functionality and user interfaces. The only differences are their branding and purchasing models.
+
+Both apps are developed and updated simultaneously, and are fully compatible with each other. You can share save states, play together through link cable emulation, and synchronize saves through Google Drive.
+
+- **My Boy!** is a paid app on Google Play that you purchase upfront.
+
+  <a href="https://play.google.com/store/apps/details?id=com.fastemulator.gba"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="60"></a>
+
+- **Linkboy** is free to download, with a one-time purchase to unlock Premium features. It's available on Android and iOS, where it's listed as Linking Boy.
+
+  <a href="https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="60"></a>
+  <a href="https://apps.apple.com/us/app/linking-boy/id6695762604"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="60"></a>
