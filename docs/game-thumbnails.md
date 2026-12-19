@@ -30,6 +30,4 @@ My Boy! can also download thumbnails from a server URL that you provide for each
 For example, if your server URL is `http://thumbnails.example.com/gba/` and a game's No-Intro name is `My Game`, My Boy! will try to download the game's thumbnail image from:  
 `http://thumbnails.example.com/gba/My%20Game.png`
 
-!!! note
-    After setting URLs, you may need to rescan your games for thumbnails to appear. This only needs to be done once.
 
