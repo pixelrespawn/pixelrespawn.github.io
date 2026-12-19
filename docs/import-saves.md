@@ -8,14 +8,14 @@ The following steps explain how to transfer in-game saves from another emulator 
 ## 1. Locate your existing save files
 
 1. Open a file manager on your device.
-2. Find the folder where your previous emulator stores its save files. Depending on the emulator, they may be stored alongside your game ROMs or in a dedicated save folder.
+2. Find the folder where your previous emulator stores its save files. Depending on the emulator, they may be stored alongside your game files or in a dedicated save folder.
 3. Look for files ending in **`.sav`**.
 
 !!! note
     If you cannot access the emulator's save folder directly, use its export or backup feature to save your in-game saves to an accessible location.
 
 !!! tip
-    Make sure each save file has the same filename as its corresponding game ROM, excluding the file extension.
+    Make sure each save file has the same filename as its corresponding game file, excluding the file extension.
 
 ## 2. Copy saves to My Boy!
 
