@@ -1,6 +1,6 @@
 # Skin specification
 
-This reference describes the file structure and JSON format used to create controller skins for My Boy!.
+This reference describes the file structure and JSON format used to create controller skins for My Boy! and Linkboy.
 
 ## Package format
 
