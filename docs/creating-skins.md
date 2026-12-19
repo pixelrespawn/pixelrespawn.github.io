@@ -2,7 +2,7 @@
 
 You can download skins from the [skin gallery](skins/index.md) and extract their `.lbskin` packages for further study. If your archive tool does not recognize the extension, rename a copy to `.zip` before extracting it.
 
-Follow these steps to create a controller skin for Linkboy. The [skin specification](skin-spec.md) describes the file formats and available options in detail.
+Follow these steps to create a controller skin for My Boy!. The [skin specification](skin-spec.md) describes the file formats and available options in detail.
 
 ## 1. Choose a skin type
 
@@ -67,7 +67,7 @@ Add your layout files to `info.json`, including each file’s virtual canvas dim
 }
 ```
 
-Include only the layouts you have created. See [Layout entries](skin-spec.md#layout-entries) for how Linkboy selects and scales layouts for different screens.
+Include only the layouts you have created. See [Layout entries](skin-spec.md#layout-entries) for how My Boy! selects and scales layouts for different screens.
 
 ## 5. Package your skin
 
@@ -75,9 +75,9 @@ Check that all referenced layouts and images are present in your skin folder. Fi
 
 ZIP the **contents** of the folder so `info.json` is at the archive root, then rename the archive from `.zip` to `.lbskin`. See [Package format](skin-spec.md#package-format) for details.
 
-## 6. Try it in Linkboy
+## 6. Try it in My Boy!
 
-[Install your skin](using-skins.md#install-a-skin) in Linkboy. For a full skin, create a layout profile from it. For a control skin, apply it to a profile that was not created from a full skin.
+[Install your skin](using-skins.md#install-a-skin) in My Boy!. For a full skin, create a layout profile from it. For a control skin, apply it to a profile that was not created from a full skin.
 
 Try the skin in a game and adjust your artwork or layouts as needed. When testing updated full-skin layouts, create a new profile if you have edited the previous one.
 
