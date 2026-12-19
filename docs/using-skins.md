@@ -1,6 +1,6 @@
 # Using skins
 
-Controller skins change the appearance of Linkboy’s on-screen controller. This feature is available in Linkboy version **4.0.0** or later.
+Controller skins change the appearance of the on-screen controller.
 
 ## Download a skin
 
@@ -8,7 +8,7 @@ Choose a skin from the [skin gallery](skins/index.md) and save its **`.lbskin`**
 
 ## Install a skin
 
-1. Open Linkboy’s **Settings** and go to **Virtual controller → Layouts & skins**.
+1. Open My Boy!’s **Settings** and go to **Virtual controller → Layouts & skins**.
 2. Tap **+**, then **Install skin**.
 3. Select the downloaded `.lbskin` file and confirm installation.
 
