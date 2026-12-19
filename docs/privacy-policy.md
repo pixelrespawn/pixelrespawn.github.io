@@ -2,7 +2,7 @@
 
 **Effective date:** [09/03/2025]
 
-**My Boy!** and **Linkboy** (listed as **Linking Boy** on iOS) are Game Boy Advance emulators developed by Pixel Respawn LLC. This Privacy Policy applies equally to both apps. We respect your privacy and are committed to being transparent about how we handle your information.
+**My Boy!** and **Linkboy** (listed as **Linking Boy** on iOS) are apps developed by Pixel Respawn LLC. This Privacy Policy applies equally to both apps. We respect your privacy and are committed to being transparent about how we handle your information.
 
 ---
 
