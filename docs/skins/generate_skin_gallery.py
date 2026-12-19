@@ -675,7 +675,7 @@ def build_skin_card(skin, previews, missing):
 def write_gallery_page(output, groups, guide_url):
     """Write a single MkDocs page with its gallery styles and viewer script."""
     content = (
-        '<h1>Download skins</h1><p>Give Linkboy a new look with custom controller skins. Download a skin below, then see <a href="'
+        '<h1>Download skins</h1><p>Give the app a new look with custom controller skins. Download a skin below, then see <a href="'
         + html.escape(guide_url, quote=True)
         + '">Using skins</a> for installation and setup instructions.</p>'
     )
