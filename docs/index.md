@@ -24,12 +24,12 @@ Both apps are developed and updated simultaneously, and are fully compatible wit
 - **My Boy!** is a paid app on Google Play that you purchase upfront.
 
   <div style="margin-left: 1.5em;">
-    <a href="https://play.google.com/store/apps/details?id=com.fastemulator.gba"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.fastemulator.gba"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:40px;width:auto;max-width:none;"></a>
   </div>
 
 - **Linkboy** is free to download, with a one-time purchase to unlock Premium features. It's available on Android and iOS, where it's listed as Linking Boy.
 
   <div style="margin-left: 1.5em;">
-    <a href="https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="40"></a>
-    <a href="https://apps.apple.com/us/app/linking-boy/id6695762604"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:40px;width:auto;max-width:none;"></a>
+    <a href="https://apps.apple.com/us/app/linking-boy/id6695762604"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:40px;width:auto;max-width:none;"></a>
   </div>
