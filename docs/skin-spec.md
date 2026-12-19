@@ -1,10 +1,10 @@
 # Skin specification
 
-This reference describes the file structure and JSON format used to create controller skins for Linkboy.
+This reference describes the file structure and JSON format used to create controller skins for My Boy!.
 
 ## Package format
 
-A Linkboy skin package is a ZIP archive with a filename ending in `.lbskin`. The archive must contain `info.json` at its root.
+A My Boy! skin package is a ZIP archive with a filename ending in `.lbskin`. The archive must contain `info.json` at its root.
 
 Any file referenced in `info.json` or a layout JSON file can use a path relative to the **archive root**. For example, you can place layout files in `layouts/` and background or overlay images in `images/`, then reference them as `layouts/portrait.json` and `images/background.png`. Paths are always relative to the archive root, even when the referring layout file is in a subdirectory.
 
@@ -59,11 +59,11 @@ Each layout entry contains:
 }
 ```
 
-The `width` and `height` define a **virtual canvas**. All coordinates and sizes in that layout JSON file relate to this canvas. Linkboy converts them to real screen coordinates at runtime; the canvas dimensions do not have to match the device’s screen resolution.
+The `width` and `height` define a **virtual canvas**. All coordinates and sizes in that layout JSON file relate to this canvas. My Boy! converts them to real screen coordinates at runtime; the canvas dimensions do not have to match the device’s screen resolution.
 
-Linkboy chooses the best layout according to the screen’s aspect ratio and resolution. When two layouts have very close aspect ratios, it chooses the layout whose canvas size is closest to the screen resolution.
+My Boy! chooses the best layout according to the screen’s aspect ratio and resolution. When two layouts have very close aspect ratios, it chooses the layout whose canvas size is closest to the screen resolution.
 
-If the chosen layout’s virtual canvas size differs from the screen size, Linkboy scales the layout to fit the screen while preserving its aspect ratio, then centers it on the screen.
+If the chosen layout’s virtual canvas size differs from the screen size, My Boy! scales the layout to fit the screen while preserving its aspect ratio, then centers it on the screen.
 
 A control skin can omit `layouts`:
 
@@ -227,13 +227,13 @@ This abbreviated example illustrates the structure.
 
 ## Control images
 
-Linkboy looks up control images by filename; individual controls do not have an image filename field.
+My Boy! looks up control images by filename; individual controls do not have an image filename field.
 
 ### Buttons
 
 Use the key name for the base image and append `_pressed` for the optional pressed image.
 
-For combined inputs, Linkboy joins the key names with `+` in the declaration order shown in [Supported keys](#supported-keys), regardless of their order in the JSON array. For example, a button combining A, B, Select, and Start uses `A+B+Select+Start.png` and optionally `A+B+Select+Start_pressed.png`.
+For combined inputs, My Boy! joins the key names with `+` in the declaration order shown in [Supported keys](#supported-keys), regardless of their order in the JSON array. For example, a button combining A, B, Select, and Start uses `A+B+Select+Start.png` and optionally `A+B+Select+Start_pressed.png`.
 
 | Control | Base image | Optional pressed image |
 | --- | --- | --- |
@@ -273,7 +273,7 @@ All directional images are optional. Any missing directional image uses `dpad.pn
 
 ### Default skin fallback
 
-If a control’s base image is absent, Linkboy uses the default skin’s image for that control. This lets a skin replace selected controls without supplying a complete image set.
+If a control’s base image is absent, My Boy! uses the default skin’s image for that control. This lets a skin replace selected controls without supplying a complete image set.
 
 If the base image is present but a pressed or directional image is absent, the supplied base image is used for that state.
 
