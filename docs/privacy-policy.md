@@ -17,8 +17,8 @@ The App itself does not collect or store any personal information on our servers
 - Linkboy does not transmit personal data to its own servers. Any data sent to RetroAchievements is managed by RetroAchievements, who provide mechanisms for data access, correction, and deletion in accordance with GDPR.
 
 ### 2. Google Drive Sync
-- If you choose to sync with Google Drive, the App uses the `drive.file` scope, which only allows access to files created by the App.
-- Only save files and cheats created by Linkboy are uploaded, and the App does not have access to any other files in your Google Drive.
+- If you choose to sync with Google Drive, the App requests access using the `drive.file` permission.
+- Only save files, cheats, and manually added game thumbnails are uploaded to Google Drive.
 - You can revoke access at any time in your Google Account settings.
 
 ---
