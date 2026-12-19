@@ -22,7 +22,7 @@ markdown_extensions:
 
 theme:
   name: material
-  logo: images/linkboy-icon.svg
+  logo: images/myboy-icon.svg
   favicon: images/favicon.png
   palette:
     - media: "(prefers-color-scheme)"
