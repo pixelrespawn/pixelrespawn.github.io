@@ -1,39 +1,40 @@
 # Import saves
 
 !!! note
-    Only **in-game saves** (as opposed to state saves) can be shared between emulators.
+    Only **in-game saves** (usually `.sav` files), not save states, can be shared between different emulators.
 
-The following steps demonstrate how to import saves from the **My Boy!** emulator:
+The following steps explain how to transfer in-game saves from another emulator to Linkboy.
 
-1. In Linkboy, tap the **_Settings_** tab on the bottom. Scroll down, find and tap **_Open app folder_**. A file manager will show up.
+## 1. Locate your existing save files
 
-2. In the file manager, click the 3-bar icon on the top-left, scroll down and tap **My Boy!**.
+1. Open a file manager on your device.
+2. Find the folder where your previous emulator stores its save files. Depending on the emulator, they may be stored alongside your game ROMs or in a dedicated save folder.
+3. Look for files ending in **`.sav`**.
 
-    !!! note
-        If you can't find it, please update My Boy! to the latest version.
+!!! note
+    If you cannot access the emulator's save folder directly, use its export or backup feature to save your in-game saves to an accessible location.
 
-3. The file manager should now show the internal file structure of My Boy!. Tap the **_save_** subfolder.
+!!! tip
+    Make sure each save file has the same filename as its corresponding game ROM, excluding the file extension.
 
-4. Select all the files ending with **_.sav_** that you would like to import by tapping the icons on the left side of the file names.
+## 2. Copy saves to Linkboy
 
-    !!! tip
-        * If the file names are too long and hard to read, it may be helpful to switch to list view and landscape mode.
-
-        * You can select all files regardless of their types, but only .sav files will be recognized by Linkboy.
-
-5. Tap the 3-dot icon on the top-right, choose **_Copy to…_**
-
-6. Once again, click the 3-bar icon on the top-left but choose **Linkboy** this time.
-
-7. The file manager should now show the internal file structure of Linkboy. Tap the **_saves_** subfolder.
+1. In Linkboy, tap the **_Settings_** tab at the bottom. Scroll down, find and tap **_Open app folder_**. A file manager will open.
+2. The file manager should show Linkboy's internal file structure. Tap the **_saves_** subfolder.
 
     !!! note
-        The saves folder may not have been created if you have not yet used Linkboy to play a game. In that case, you can manually create one with the file manager.
+        The saves folder may not have been created if you have not yet used Linkboy to play a game. In that case, you can manually create one using the file manager.
 
-8. Tap the **_Copy_** button, which will copy all your selected files to this folder.
+3. In the same file manager, navigate back to the folder containing your source emulator's `.sav` files.
+4. Select the `.sav` files you want to import by tapping the icons on the left side of their filenames.
+5. Tap the 3-dot icon on the top-right and choose **_Copy to…_**.
+6. Click the 3-bar icon on the top-left and choose **Linkboy**.
+7. Navigate to the **_saves_** subfolder.
+8. Tap the **_Copy_** button to copy the selected files into this folder.
 
     !!! note
-        If there are already files with the same names, they will be renamed to _.bak_ before being overwritten.
+        If there are already files with the same names, they will be renamed to `.bak` before being overwritten.
 
-9. Now switch back to Linkboy. Start your game, tap the menu button, and then the 3-bar icon. Tap 'Reboot game'. The game will restart and your new _.sav_ file will be picked up by the emulator.
+## 3. Load your saves
 
+Now switch back to Linkboy. Start your game, tap the menu button, and then the 3-bar icon. Tap **_Reboot_**. The game will restart and your new `.sav` file will be picked up by the emulator.
