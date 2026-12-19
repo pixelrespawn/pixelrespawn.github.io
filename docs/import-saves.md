@@ -15,7 +15,7 @@ The following steps explain how to transfer in-game saves from another emulator 
     If you cannot access the emulator's save folder directly, use its export or backup feature to save your in-game saves to an accessible location.
 
 !!! tip
-    Make sure each save file has the same filename as its corresponding game file, excluding the file extension.
+    Make sure each save file has the same filename as its corresponding game file, excluding the file extension. For example, `My Game.sav` should correspond to `My Game.gba`.
 
 ## 2. Copy saves to My Boy!
 
