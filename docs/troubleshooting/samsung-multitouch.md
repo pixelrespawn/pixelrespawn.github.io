@@ -4,7 +4,7 @@ In rare cases, some Samsung devices may experience multi-touch issues when using
 
 ## Why does this happen?
 
-This is a compatibility issue involving Samsung Game Booster and Jetpack Compose, Google's modern UI framework used by My Boy!. Older versions of My Boy! did not exhibit this problem because they used a different UI framework.
+This is a compatibility issue involving Samsung Game Booster and Jetpack Compose, Google's modern UI framework used by My Boy!. Older versions of My Boy! did not exhibit this problem because they used the legacy UI framework.
 
 We, along with other developers, have reported this issue to Samsung. Unfortunately, Samsung does not recognize it as a bug. As a result, Samsung has removed My Boy! from its game optimization list, which did fix the issue. The majority of users should not have this problem any more. However, this change may not have been applied to your device yet (e.g., due to lack of network access or delayed settings synchronization).
 
