@@ -6,3 +6,40 @@
   height: 2.4rem;
   width: auto;
 }
+
+/* Responsive screenshot gallery */
+.md-typeset table.screenshot-gallery {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.md-typeset table.screenshot-gallery th,
+.md-typeset table.screenshot-gallery td {
+  width: 33.333%;
+  padding: 0.4rem;
+  border: 0;
+}
+
+.md-typeset table.screenshot-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset table.screenshot-gallery,
+  .md-typeset table.screenshot-gallery tbody,
+  .md-typeset table.screenshot-gallery tr {
+    display: block;
+    width: 100%;
+  }
+
+  .md-typeset table.screenshot-gallery td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem 0;
+  }
+}
