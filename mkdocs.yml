@@ -6,6 +6,9 @@ nav:
   - import-saves.md
   - game-thumbnails.md
   - rom-patching.md
+  - Troubleshooting:
+    - troubleshooting/index.md
+    - troubleshooting/samsung-multitouch.md
   - Controller Skins:
     - skins/index.md
     - using-skins.md
