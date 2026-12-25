@@ -28,17 +28,6 @@ The multi-touch issue should now be resolved.
 
 ## Screenshots
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; align-items: start;">
-  <figure style="margin: 0;">
-    <img src="../images/troubleshooting/game-plugins-game-booster-plus-enabled.jpg" alt="Game Plugins with Game Booster Plus enabled" style="width: 100%; height: auto;" />
-    <figcaption>Game Plugins — Game Booster Plus enabled</figcaption>
-  </figure>
-  <figure style="margin: 0;">
-    <img src="../images/troubleshooting/game-booster-plus-my-boy-custom-mode.jpg" alt="My Boy! listed in Game Booster Plus" style="width: 100%; height: auto;" />
-    <figcaption>Game Booster Plus — My Boy! in Custom mode</figcaption>
-  </figure>
-  <figure style="margin: 0;">
-    <img src="../images/troubleshooting/game-booster-plus-graphics-quality.jpg" alt="Graphics quality setting in Game Booster Plus" style="width: 100%; height: auto;" />
-    <figcaption>Game Booster Plus — Graphics quality setting</figcaption>
-  </figure>
-</div>
+| Game Plugins — Game Booster Plus enabled | Game Booster Plus — My Boy! in Custom mode | Graphics quality setting |
+|:---:|:---:|:---:|
+| ![Game Plugins with Game Booster Plus enabled](../images/troubleshooting/game-plugins-game-booster-plus-enabled.jpg) | ![My Boy! listed in Game Booster Plus](../images/troubleshooting/game-booster-plus-my-boy-custom-mode.jpg) | ![Graphics quality setting in Game Booster Plus](../images/troubleshooting/game-booster-plus-graphics-quality.jpg) |
