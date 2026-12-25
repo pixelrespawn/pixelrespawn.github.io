@@ -28,8 +28,12 @@ The multi-touch issue should now be resolved.
 
 ## Screenshots
 
-| | | |
-|:---:|:---:|:---:|
-| ![Game Plugins with Game Booster Plus enabled](../images/troubleshooting/game-plugins-game-booster-plus-enabled.jpg) | ![My Boy! listed in Game Booster Plus](../images/troubleshooting/game-booster-plus-my-boy-custom-mode.jpg) | ![Graphics quality setting in Game Booster Plus](../images/troubleshooting/game-booster-plus-graphics-quality.jpg) |
+<table class="screenshot-gallery">
+  <tr>
+    <td><img src="/images/troubleshooting/game-plugins-game-booster-plus-enabled.jpg" alt="Game Plugins with Game Booster Plus enabled"></td>
+    <td><img src="/images/troubleshooting/game-booster-plus-my-boy-custom-mode.jpg" alt="My Boy! listed in Game Booster Plus"></td>
+    <td><img src="/images/troubleshooting/game-booster-plus-graphics-quality.jpg" alt="Graphics quality setting in Game Booster Plus"></td>
+  </tr>
+</table>
 
 *Note: In our screenshot, the Graphics quality setting is grayed out. If it isn't grayed out on your device, follow the steps above to change it to 100% and resolve the multi-touch issue.*
